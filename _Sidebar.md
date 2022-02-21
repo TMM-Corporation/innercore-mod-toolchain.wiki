@@ -1,4 +1,4 @@
-[InnerCore Tolchain](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/InnerCore-Toolchain)
+[InnerCore Tolchain](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Home)
 
 [Installation](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Installation)
 
