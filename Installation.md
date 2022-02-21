@@ -1,4 +1,4 @@
-# To setup properly required:
+To setup properly required:
 
 1. Clone or download and unzip [Toolchain](https://github.com/ToxesFoxes/innercore-mod-toolchain) into any folder
 2. [Python](https://www.python.org/) 3.6 or higher installed
