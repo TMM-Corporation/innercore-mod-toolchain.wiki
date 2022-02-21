@@ -1,6 +1,6 @@
 [InnerCore Tolchain](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Home)
 
-[Installation](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Installation)
+[Requirements and installation](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Requirements-and-installation
 
 [Environment setup](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Environment-setup)
 
