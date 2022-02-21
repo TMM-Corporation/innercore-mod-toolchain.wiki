@@ -8,4 +8,5 @@ To get started, you need to:
 
 Additional information:
 [Adding Java directories](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Adding-Java-directories)
+
 [Building and Publishing a Release Version of the Mod](https://github.com/TMM-Corporation/innercore-mod-toolchain/wiki/Building-and-Publishing-a-Release-Version-of-the-Mod)
